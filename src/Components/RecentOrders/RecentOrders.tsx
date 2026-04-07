@@ -29,7 +29,7 @@ function RecentOrders(){
                 {lastOrders.length > 0 ?
                     <tbody>
                     {lastOrders.map(order => (
-                        <OrderCard item={order} key={order.id}/>
+                        <OrderCard item={order} expandable={false} key={order.id}/>
                     ))}
                     </tbody>
                     :
